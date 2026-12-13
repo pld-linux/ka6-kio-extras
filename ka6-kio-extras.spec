@@ -11,12 +11,12 @@
 Summary:	Additional components to increase the functionality of KIO
 Summary(pl.UTF-8):	Dodatkowe komponenty rozszerzające funkcjonalność KIO
 Name:		ka6-%{kaname}
-Version:	26.08.3
+Version:	26.12.0
 Release:	1
 License:	GPL v2+/LGPL v2.1+
 Group:		X11/Libraries
 Source0:	https://download.kde.org/stable/release-service/%{ka_ver}/src/%{kaname}-%{version}.tar.xz
-# Source0-md5:	03c63d0f1f831bd0cdf43cd8284f7f5a
+# Source0-md5:	093c478b0ff1f7c858c280806e7eb2e5
 URL:		https://kde.org/
 BuildRequires:	Imath-devel >= 3.1.12
 BuildRequires:	OpenEXR-devel >= 3.0.5
@@ -215,10 +215,10 @@ rm -rf $RPM_BUILD_ROOT
 %{_libdir}/qt6/plugins/kf6/thumbcreator/textthumbnail.so
 %{_libdir}/qt6/plugins/kf6/thumbcreator/windowsexethumbnail.so
 %{_libdir}/qt6/plugins/kf6/thumbcreator/windowsimagethumbnail.so
-%{_libdir}/qt6/plugins/plasma/kcms/systemsettings_qwidgets/kcm_netpref.so
-%{_libdir}/qt6/plugins/plasma/kcms/systemsettings_qwidgets/kcm_proxy.so
 %{_libdir}/qt6/plugins/plasma/kcms/systemsettings_qwidgets/kcm_webshortcuts.so
+%{_libdir}/qt6/plugins/plasma/kcms/systemsettings/kcm_proxy.so
 %{_datadir}/config.kcfg/jpegcreatorsettings5.kcfg
+%{_datadir}/config.kcfg/kioslave.kcfg
 %{_datadir}/dbus-1/services/org.kde.kmtpd5.service
 %dir %{_datadir}/kio_filenamesearch
 %{_datadir}/kio_filenamesearch/kio-filenamesearch-grep
@@ -238,7 +238,6 @@ rm -rf $RPM_BUILD_ROOT
 %{_datadir}/solid/actions/solid_mtp.desktop
 %{_datadir}/qlogging-categories6/kio-extras.categories
 %{_datadir}/qlogging-categories6/kio-extras.renamecategories
-%{_desktopdir}/kcm_netpref.desktop
 %{_desktopdir}/kcm_proxy.desktop
 %{_desktopdir}/kcm_trash.desktop
 %{_desktopdir}/kcm_webshortcuts.desktop
